@@ -2,6 +2,7 @@ import time
 import threading
 from os.path import join, dirname
 import os
+os.environ["PYGAME_HIDE_SUPPORT_PROMPT"] = "hide"
 import pygame
 
 
@@ -18,7 +19,7 @@ TICK_SOUND_TYPE = {
 class PomoTodo:
     def __init__(self):
         # 隐藏 pygame 启动提示信息
-        os.environ["PYGAME_HIDE_SUPPORT_PROMPT"] = "hide"
+        
         pygame.mixer.init()
         self.tick_sound = None
         self.alarm_sound = None
